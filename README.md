@@ -1,2 +1,2 @@
-# Project_SpeedRacer
-Game by Rinz and LED. A destruction racer inspired from Split/Second and Motorstorm Apocalypse
+# Advanced_Prototyping
+Racing Game for Godot 4.7
